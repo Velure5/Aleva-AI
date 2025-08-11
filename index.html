@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aleva - Your Personal Fitness & Nutrition Coach</title>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(180deg, #1f012e 0%, #3e1b52 50%, #1f012e 100%);
+            background-attachment: fixed;
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #ff69b4, #8a2be2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .animate-spin {
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div id="root">
+        <div style="color: white; text-align: center; padding: 20px;">
+            Loading Aleva... If you see this message for more than a few seconds, check the browser console for errors.
+        </div>
+    </div>
+    
+    <script>
+        // Test React is working
+        console.log('React version:', React.version);
+        console.log('ReactDOM version:', ReactDOM.version);
+        console.log('No Firebase required - running in local storage mode');
+        
+        // Check if running on GitHub Pages
+        if (window.location.hostname === 'rashaadmk.github.io' || window.location.hostname.includes('github.io')) {
+            console.log('Running on GitHub Pages');
+        } else {
+            console.log('Running locally');
+        }
+    </script>
+    
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>
